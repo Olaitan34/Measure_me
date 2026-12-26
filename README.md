@@ -1,40 +1,35 @@
-# Measure Me 📏
+# Measure Me
 
-**Hardware-free anthropometric body measurement from standard 2D images using computer vision.**
+Measure Me is currently a webcam pose-detection demo. It uses OpenCV to read
+from webcam index `0` and MediaPipe Pose Landmarker to detect and draw pose
+landmarks.
 
-`Measure_me` is a lightweight Python tool built with OpenCV and MediaPipe Pose that extracts real-world tailoring and garment measurements from standard photos—eliminating the need for expensive 3D LiDAR scanners or proprietary APIs.
+## Setup
 
----
+From the repository directory, create and activate a virtual environment, then
+install the required packages:
 
-## 🎯 Why Measure Me?
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install opencv-python mediapipe
+```
 
-While enterprise fashion brands rely on costly 3D body-scanning hardware, independent tailors, bespoke garment makers, and small fashion-tech developers lack accessible, open-source tools to capture accurate body dimensions remotely. 
+Place a compatible `pose_landmarker.task` model file beside `main.py`. The
+program reports an error and exits if this file is missing. Then start the
+demo:
 
-`Measure_me` bridges this gap by translating 2D pose landmarks and reference scaling into practical tailoring metrics on standard consumer devices.
+```powershell
+python main.py
+```
 
----
+## Controls
 
-## ✨ Key Features
+Press `q` in the **Measure Me - Pose** window to exit. The webcam and OpenCV
+windows are released when the program exits.
 
-* **Zero Specialized Hardware:** Works with standard RGB images captured on everyday smartphones or webcams.
-* **Pose Landmark Detection:** Uses MediaPipe Pose (`mp_pose`) to identify key anatomical joints and body contours.
-* **Pixel-to-Real-World Calibration:** Converts pixel distances into real-world units (cm/inches) using reference object scaling or known subject height.
-* **Tailor-Ready Outputs:** Extracts core garment dimensions (e.g., shoulder width, chest/bust, waist, hip, sleeve length, and inseam).
+## Current status
 
----
-
-## 🛠️ Tech Stack
-
-* **Language:** Python 3.9+
-* **Computer Vision:** OpenCV (`opencv-python`)
-* **Pose Estimation:** MediaPipe (`mediapipe`)
-* **Numerical Processing:** NumPy
-
----
-
-## 🚀 Getting Started
-
-### 1. Clone the Repository
-```bash
-git clone [https://github.com/Olaitan34/Measure_me.git](https://github.com/Olaitan34/Measure_me.git)
-cd Measure_me
+The program displays the webcam feed with detected pose landmarks and
+connections. It does not calculate body measurements. Body-measurement math
+is a future milestone.
