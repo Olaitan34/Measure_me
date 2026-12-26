@@ -1,0 +1,76 @@
+{
+  "senator": {
+    "required_measurements": [
+      "shoulder_width",
+      "left_sleeve_length",
+      "right_sleeve_length",
+      "torso_length",
+      "left_outseam"
+    ],
+    "ease_cm": 0
+  },
+  "shirt": {
+    "required_measurements": [
+      "shoulder_width",
+      "left_sleeve_length",
+      "right_sleeve_length",
+      "torso_length",
+      "left_outseam"
+    ],
+    "ease_cm": 0
+  },
+  "full_set": {
+    "required_measurements": [
+      "shoulder_width",
+      "left_sleeve_length",
+      "right_sleeve_length",
+      "torso_length",
+      "left_outseam"
+    ],
+    "ease_cm": 0
+  },
+  "iro_buba": {
+    "required_measurements": [
+      "shoulder_width",
+      "left_sleeve_length",
+      "right_sleeve_length",
+      "torso_length",
+      "left_outseam"
+    ],
+    "ease_cm": 0,
+    "ease_note": "Metadata only; high ease (+10 cm bust) planned for v2"
+  },
+  "boubou_kaftan": {
+    "required_measurements": [
+      "shoulder_width",
+      "left_sleeve_length",
+      "right_sleeve_length",
+      "torso_length",
+      "left_outseam"
+    ],
+    "ease_cm": 0,
+    "ease_note": "Metadata only; very high drape ease (+14 cm) planned for v2"
+  },
+  "fitted_gown_blouse": {
+    "required_measurements": [
+      "shoulder_width",
+      "left_sleeve_length",
+      "right_sleeve_length",
+      "torso_length",
+      "left_outseam"
+    ],
+    "ease_cm": 0,
+    "ease_note": "Metadata only; low ease (+3 cm) + half-length planned for v2"
+  },
+  "corset_asoebi": {
+    "required_measurements": [
+      "shoulder_width",
+      "left_sleeve_length",
+      "right_sleeve_length",
+      "torso_length",
+      "left_outseam"
+    ],
+    "ease_cm": 0,
+    "ease_note": "Metadata only; 0 cm / manual tape check on bust & under-bust planned for v2"
+  }
+}
